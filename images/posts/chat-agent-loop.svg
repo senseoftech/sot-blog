@@ -1,0 +1,118 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2430"/>
+      <stop offset="100%" stop-color="#12161d"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3fb950"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ffa657"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <rect width="1200" height="600" fill="url(#glow)"/>
+
+  <g stroke="#30363d" stroke-opacity="0.18" stroke-width="1">
+    <path d="M0 150 H1200 M0 300 H1200 M0 450 H1200"/>
+    <path d="M300 0 V600 M600 0 V600 M900 0 V600"/>
+  </g>
+
+  <text x="600" y="62" text-anchor="middle" fill="#38bdf8" font-size="17" letter-spacing="4" font-weight="600">CHAT&#160;&#160;&#183;&#160;&#160;AGENT&#160;&#160;&#183;&#160;&#160;LOOP&#160;&#160;&#8212;&#160;&#160;TROIS&#160;&#160;NIVEAUX&#160;&#160;DE&#160;&#160;D&#201;L&#201;GATION</text>
+
+  <!-- Card 1: CHAT -->
+  <g>
+    <rect x="55" y="110" width="340" height="390" rx="16" fill="url(#card)" stroke="#38bdf8" stroke-width="2"/>
+    <text x="225" y="155" text-anchor="middle" fill="#38bdf8" font-size="21" font-weight="700" letter-spacing="2">CHAT</text>
+
+    <!-- you -->
+    <circle cx="135" cy="255" r="30" fill="#12161d" stroke="#e6edf3" stroke-width="2"/>
+    <circle cx="135" cy="246" r="8" fill="none" stroke="#e6edf3" stroke-width="2"/>
+    <path d="M119 272 Q135 258 151 272" stroke="#e6edf3" stroke-width="2" fill="none"/>
+    <text x="135" y="308" text-anchor="middle" fill="#9198a1" font-size="13">vous</text>
+
+    <!-- AI -->
+    <circle cx="315" cy="255" r="30" fill="#12161d" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="304" cy="250" r="4.5" fill="#38bdf8"/>
+    <circle cx="326" cy="250" r="4.5" fill="#38bdf8"/>
+    <path d="M303 268 Q315 276 327 268" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+    <text x="315" y="308" text-anchor="middle" fill="#9198a1" font-size="13">IA</text>
+
+    <!-- one exchange -->
+    <path d="M172 245 H278" stroke="#38bdf8" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+    <path d="M278 267 H172" stroke="#38bdf8" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arrowBlue)"/>
+    <text x="225" y="232" text-anchor="middle" fill="#9198a1" font-size="12">question</text>
+    <text x="225" y="292" text-anchor="middle" fill="#9198a1" font-size="12">r&#233;ponse</text>
+
+    <text x="225" y="360" text-anchor="middle" fill="#e6edf3" font-size="15" font-weight="600">vous d&#233;l&#233;guez une r&#233;ponse</text>
+    <text x="225" y="390" text-anchor="middle" fill="#9198a1" font-size="13">le moteur, c'est vous</text>
+    <text x="225" y="462" text-anchor="middle" fill="#ffa657" font-size="13" font-weight="600">s'arr&#234;te : quand vous arr&#234;tez</text>
+  </g>
+
+  <!-- Card 2: AGENT -->
+  <g>
+    <rect x="430" y="110" width="340" height="390" rx="16" fill="url(#card)" stroke="#3fb950" stroke-width="2"/>
+    <text x="600" y="155" text-anchor="middle" fill="#3fb950" font-size="21" font-weight="700" letter-spacing="2">AGENT</text>
+
+    <!-- agentic loop circle -->
+    <path d="M600 190 A 72 72 0 1 1 599.9 190" fill="none" stroke="#3fb950" stroke-width="2.5" transform="rotate(0 600 262)" stroke-dasharray="0"/>
+    <path d="M540 302 A 72 72 0 0 1 600 190" fill="none" stroke="#3fb950" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+    <text x="600" y="245" text-anchor="middle" fill="#e6edf3" font-size="13">penser</text>
+    <text x="600" y="268" text-anchor="middle" fill="#e6edf3" font-size="13">agir</text>
+    <text x="600" y="291" text-anchor="middle" fill="#e6edf3" font-size="13">observer</text>
+
+    <!-- exit to goal -->
+    <path d="M672 262 H716" stroke="#3fb950" stroke-width="2.5" fill="none" marker-end="url(#arrowGreen)"/>
+    <circle cx="736" cy="262" r="16" fill="#12161d" stroke="#3fb950" stroke-width="2"/>
+    <path d="M728 262 L734 268 L745 255" stroke="#3fb950" stroke-width="2.5" fill="none"/>
+
+    <text x="600" y="360" text-anchor="middle" fill="#e6edf3" font-size="15" font-weight="600">vous d&#233;l&#233;guez un r&#233;sultat</text>
+    <text x="600" y="390" text-anchor="middle" fill="#9198a1" font-size="13">la boucle agentique relance</text>
+    <text x="600" y="462" text-anchor="middle" fill="#ffa657" font-size="13" font-weight="600">s'arr&#234;te : objectif atteint</text>
+  </g>
+
+  <!-- Card 3: LOOP -->
+  <g>
+    <rect x="805" y="110" width="340" height="390" rx="16" fill="url(#card)" stroke="#ffa657" stroke-width="2"/>
+    <text x="975" y="155" text-anchor="middle" fill="#ffa657" font-size="21" font-weight="700" letter-spacing="2">LOOP</text>
+
+    <!-- clock -->
+    <circle cx="975" cy="215" r="24" fill="#12161d" stroke="#ffa657" stroke-width="2"/>
+    <path d="M975 201 V215 L986 222" stroke="#ffa657" stroke-width="2.5" fill="none"/>
+
+    <!-- repeated small agent loops -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="880" cy="290" r="18"/>
+      <circle cx="975" cy="290" r="18"/>
+      <circle cx="1070" cy="290" r="18"/>
+    </g>
+    <g stroke="#ffa657" stroke-width="2" fill="none">
+      <path d="M900 290 H955" marker-end="url(#arrowOrange)"/>
+      <path d="M995 290 H1050" marker-end="url(#arrowOrange)"/>
+      <path d="M1090 290 H1118" stroke-dasharray="5 5"/>
+    </g>
+    <text x="880" y="295" text-anchor="middle" fill="#3fb950" font-size="11">agent</text>
+    <text x="975" y="295" text-anchor="middle" fill="#3fb950" font-size="11">agent</text>
+    <text x="1070" y="295" text-anchor="middle" fill="#3fb950" font-size="11">agent</text>
+    <text x="975" y="330" text-anchor="middle" fill="#9198a1" font-size="12">&#224; intervalle ou sur d&#233;clencheur&#8230;</text>
+
+    <text x="975" y="360" text-anchor="middle" fill="#e6edf3" font-size="15" font-weight="600">vous d&#233;l&#233;guez une veille</text>
+    <text x="975" y="390" text-anchor="middle" fill="#9198a1" font-size="13">le rythme relance, ind&#233;finiment</text>
+    <text x="975" y="437" text-anchor="middle" fill="#ffa657" font-size="13" font-weight="600">ne s'arr&#234;te pas :</text>
+    <text x="975" y="462" text-anchor="middle" fill="#ffa657" font-size="13" font-weight="600">budget + checkpoints obligatoires</text>
+  </g>
+
+  <text x="600" y="548" text-anchor="middle" fill="#6e7681" font-size="16" letter-spacing="2">
+    TROIS  FA&#199;ONS  DE  FAIRE  TRAVAILLER  L'IA  &#183;  THREE  WAYS  TO  PUT  AI  TO  WORK
+  </text>
+</svg>
