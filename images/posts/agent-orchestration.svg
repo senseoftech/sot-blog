@@ -1,0 +1,131 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2430"/>
+      <stop offset="100%" stop-color="#12161d"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3fb950"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <rect width="1200" height="600" fill="url(#glow)"/>
+
+  <g stroke="#30363d" stroke-opacity="0.18" stroke-width="1">
+    <path d="M0 150 H1200 M0 300 H1200 M0 450 H1200"/>
+    <path d="M300 0 V600 M600 0 V600 M900 0 V600"/>
+  </g>
+
+  <text x="600" y="62" text-anchor="middle" fill="#38bdf8" font-size="17" letter-spacing="4" font-weight="600">AGENT&#160;&#160;ORCHESTRATION&#160;&#160;&#183;&#160;&#160;LE&#160;&#160;CHEF&#160;&#160;D'ORCHESTRE&#160;&#160;DE&#160;&#160;VOS&#160;&#160;IA</text>
+
+  <!-- Left card: the conductor and the sections -->
+  <g>
+    <rect x="60" y="110" width="620" height="390" rx="16" fill="url(#card)" stroke="#38bdf8" stroke-width="2"/>
+
+    <!-- conductor -->
+    <circle cx="370" cy="185" r="36" fill="#12161d" stroke="#bc8cff" stroke-width="2.5"/>
+    <circle cx="358" cy="179" r="5" fill="#bc8cff"/>
+    <circle cx="382" cy="179" r="5" fill="#bc8cff"/>
+    <path d="M357 198 Q370 207 383 198" stroke="#bc8cff" stroke-width="2.5" fill="none"/>
+    <path d="M400 160 L428 132" stroke="#bc8cff" stroke-width="2.5"/>
+    <text x="475" y="190" fill="#bc8cff" font-size="15" font-weight="700">le chef</text>
+    <text x="475" y="212" fill="#9198a1" font-size="12">code ou agent</text>
+
+    <!-- distribute arrows -->
+    <g stroke="#38bdf8" stroke-width="2" fill="none">
+      <path d="M340 215 Q250 250 195 285" marker-end="url(#arrowBlue)"/>
+      <path d="M370 226 V285" marker-end="url(#arrowBlue)"/>
+      <path d="M400 215 Q490 250 545 285" marker-end="url(#arrowBlue)"/>
+    </g>
+    <text x="245" y="250" text-anchor="middle" fill="#9198a1" font-size="12">d&#233;composer &#183; distribuer</text>
+
+    <!-- three specialist agents -->
+    <g>
+      <circle cx="185" cy="320" r="32" fill="#12161d" stroke="#3fb950" stroke-width="2"/>
+      <text x="185" y="316" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">agent</text>
+      <text x="185" y="332" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">s&#233;curit&#233;</text>
+      <circle cx="370" cy="320" r="32" fill="#12161d" stroke="#3fb950" stroke-width="2"/>
+      <text x="370" y="316" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">agent</text>
+      <text x="370" y="332" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">perf</text>
+      <circle cx="555" cy="320" r="32" fill="#12161d" stroke="#3fb950" stroke-width="2"/>
+      <text x="555" y="316" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">agent</text>
+      <text x="555" y="332" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="600">style</text>
+    </g>
+
+    <!-- collect arrows to synthesis -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <path d="M205 348 Q290 405 335 420" marker-end="url(#arrowGreen)"/>
+      <path d="M370 352 V410" marker-end="url(#arrowGreen)"/>
+      <path d="M535 348 Q450 405 405 420" marker-end="url(#arrowGreen)"/>
+    </g>
+    <rect x="300" y="415" width="140" height="46" rx="10" fill="#12161d" stroke="#ffa657" stroke-width="2"/>
+    <text x="370" y="443" text-anchor="middle" fill="#ffa657" font-size="14" font-weight="700">synth&#232;se</text>
+    <text x="510" y="443" fill="#9198a1" font-size="12">collecter &#183; synth&#233;tiser</text>
+  </g>
+
+  <!-- Right card: the five patterns as glyphs -->
+  <g>
+    <rect x="715" y="110" width="425" height="390" rx="16" fill="url(#card)" stroke="#30363d" stroke-width="1.5"/>
+    <text x="927" y="150" text-anchor="middle" fill="#38bdf8" font-size="15" font-weight="700" letter-spacing="2">LES&#160;5&#160;PATTERNS</text>
+
+    <!-- pipeline -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="760" cy="195" r="8" fill="#12161d"/>
+      <circle cx="800" cy="195" r="8" fill="#12161d"/>
+      <circle cx="840" cy="195" r="8" fill="#12161d"/>
+      <path d="M770 195 H790 M810 195 H830"/>
+    </g>
+    <text x="880" y="200" fill="#e6edf3" font-size="14">pipeline</text>
+
+    <!-- fan-out -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="760" cy="255" r="8" fill="#12161d"/>
+      <circle cx="810" cy="235" r="8" fill="#12161d"/>
+      <circle cx="810" cy="255" r="8" fill="#12161d"/>
+      <circle cx="810" cy="275" r="8" fill="#12161d"/>
+      <path d="M768 251 L800 238 M770 255 H800 M768 259 L800 272"/>
+    </g>
+    <text x="880" y="260" fill="#e6edf3" font-size="14">fan-out</text>
+
+    <!-- orchestrator-workers -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="760" cy="320" r="10" fill="#12161d" stroke="#bc8cff"/>
+      <circle cx="812" cy="303" r="8" fill="#12161d"/>
+      <circle cx="812" cy="337" r="8" fill="#12161d"/>
+      <path d="M769 315 L802 306 M769 325 L802 334"/>
+      <path d="M812 313 V327" stroke-dasharray="3 3"/>
+    </g>
+    <text x="880" y="325" fill="#e6edf3" font-size="14">orchestrateur-ouvriers</text>
+
+    <!-- handoff -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="765" cy="385" r="9" fill="#12161d"/>
+      <circle cx="825" cy="385" r="9" fill="#12161d"/>
+      <path d="M777 385 H813" marker-end="url(#arrowGreen)"/>
+    </g>
+    <text x="880" y="390" fill="#e6edf3" font-size="14">passage de relais</text>
+
+    <!-- judge panel -->
+    <g stroke="#3fb950" stroke-width="2" fill="none">
+      <circle cx="755" cy="432" r="7" fill="#12161d"/>
+      <circle cx="755" cy="452" r="7" fill="#12161d"/>
+      <circle cx="755" cy="472" r="7" fill="#12161d"/>
+      <circle cx="822" cy="452" r="10" fill="#12161d" stroke="#ffa657"/>
+      <path d="M764 435 L810 448 M764 452 H810 M764 469 L810 456"/>
+    </g>
+    <text x="880" y="457" fill="#e6edf3" font-size="14">panel de juges</text>
+  </g>
+
+  <text x="600" y="548" text-anchor="middle" fill="#6e7681" font-size="16" letter-spacing="2">
+    L'AGENT  ORCHESTRATION  &#183;  C'EST  PAS  SORCIER  /  IT'S  NOT  ROCKET  SCIENCE
+  </text>
+</svg>
